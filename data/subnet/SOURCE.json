@@ -1,0 +1,52 @@
+{
+  "what": "Verbatim copies of fugal-subnet's pinned routing tables. Consensus state there; read-only here. Never refresh, reformat or hand-edit: fugal/subnet.py checks every sha256 below at load.",
+  "repository": "https://github.com/fugal-ai/fugal-subnet",
+  "license": "MIT (fugal-subnet). See NOTICE.",
+  "commit": "066c601b3f821cae3f2f406b22746b4facb49f02",
+  "subnet_version": "0.6.0",
+  "copied": "2026-11-17",
+  "note": "v1/v2 files are unchanged since commit 2973b52 (v0.3.1); the v3 files and head_odds.py are from 066c601 (v0.6.0: protocol v3 menu A, and menu B from finney block 9,531,000). Update every file together from one subnet commit and update the hashes here in the same commit.",
+  "files": {
+    "models_v1.json": {
+      "from": "fugal_subnet/routing_data/models.json",
+      "sha256": "7bc8e332a43833bb4eaccef21e784f57ffde9e49e343275f822f35d9a6d19b27"
+    },
+    "benchmark_tokens_v1.json": {
+      "from": "fugal_subnet/routing_data/benchmark_tokens_v1.json",
+      "sha256": "ff27d828a4fe9cc50c703a9a56d37de5542f3a447c6e5bd63b3955d7346f5fa0"
+    },
+    "models_v2.json": {
+      "from": "fugal_subnet/routing_data/models_v2.json",
+      "sha256": "9b18e3fbc786c3aea90966b69984717ead66c27f4bf4a98a388a9674f1be2aaa"
+    },
+    "benchmark_tokens_v2.json": {
+      "from": "fugal_subnet/routing_data/benchmark_tokens_protocol_v2.json",
+      "sha256": "acd8ff4cd9a6511b35f78990dad53da01437cc1567040ef3f70ef88b8c4c2b4f"
+    },
+    "models_v3.json": {
+      "from": "fugal_subnet/routing_data/models_v3.json",
+      "sha256": "1494ad3f597f77f20a4bafb0c7401a23c357a4afb140fcab895d49bb6b6881f2"
+    },
+    "benchmark_tokens_v3.json": {
+      "from": "fugal_subnet/routing_data/benchmark_tokens_protocol_v3.json",
+      "sha256": "17d362de9f5675bf3a677c5dae5fa7dc1a4363ae966e22bc73b8a91691e2526a"
+    },
+    "models_v3b.json": {
+      "from": "fugal_subnet/routing_data/models_v3b.json",
+      "sha256": "28903ad0054bbc33ddc8d4c50e9713010c370e7e4551bb1075e93dbf884891ff"
+    },
+    "benchmark_tokens_v3b.json": {
+      "from": "fugal_subnet/routing_data/benchmark_tokens_protocol_v3b.json",
+      "sha256": "57e23781338ab466a3fbdf556c03946f86f90e89e8a1cdea3c51ea26dc75040f"
+    }
+  },
+  "head_odds": {
+    "from": "fugal_subnet/head_odds.py",
+    "vendored": "fugal/head_odds.py",
+    "sha256": "482afb7085ccae751b1aea36a4e68ea491ef70b331d67d18725aa17cef343b23"
+  },
+  "system_prompt_v3": {
+    "source": "fugal_subnet/config.py HARNESS_SYSTEM_PROMPT_V3",
+    "sha256": "7b300e491b7a5d8cb9629b8799115c52983ddfb93f4981b145f85ce3f31591d1"
+  }
+}

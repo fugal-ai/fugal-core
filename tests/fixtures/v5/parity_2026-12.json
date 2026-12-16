@@ -1,0 +1,491 @@
+{
+ "menus": [
+  {
+   "epoch": 26788,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": false,
+   "spec_epoch": 26790
+  },
+  {
+   "epoch": 26789,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": false,
+   "spec_epoch": 26791
+  },
+  {
+   "epoch": 26790,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": false,
+   "spec_epoch": 26792
+  },
+  {
+   "epoch": 26791,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26793
+  },
+  {
+   "epoch": 26792,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": false,
+   "spec_epoch": 26794
+  },
+  {
+   "epoch": 26793,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26795
+  },
+  {
+   "epoch": 26794,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": false,
+   "spec_epoch": 26796
+  },
+  {
+   "epoch": 26797,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26799
+  },
+  {
+   "epoch": 26798,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26800
+  },
+  {
+   "epoch": 26799,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": false,
+   "spec_epoch": 26801
+  },
+  {
+   "epoch": 26800,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26802
+  },
+  {
+   "epoch": 26801,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26803
+  },
+  {
+   "epoch": 26802,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26804
+  },
+  {
+   "epoch": 26803,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26805
+  },
+  {
+   "epoch": 26804,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": false,
+   "spec_epoch": 26806
+  },
+  {
+   "epoch": 26805,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26807
+  },
+  {
+   "epoch": 26806,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": false,
+   "spec_epoch": 26808
+  },
+  {
+   "epoch": 26807,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26809
+  },
+  {
+   "epoch": 26808,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26810
+  },
+  {
+   "epoch": 26809,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26811
+  },
+  {
+   "epoch": 26810,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26812
+  },
+  {
+   "epoch": 26811,
+   "next_menu_prices_the_exam": true,
+   "own_menu_prices_the_exam": true,
+   "spec_epoch": 26813
+  }
+ ],
+ "reveals": [
+  {
+   "box_checked": 62,
+   "box_checked_remixed": 35,
+   "box_picks_equal": 58,
+   "box_wrong": [
+    {
+     "box": "openai/gpt-6.1-sol@medium",
+     "box_rows_max_abs_diff": 0.002974957227706909,
+     "box_utilities": {
+      "openai/gpt-6.1-sol@low": "223698499707989039622544183941/472236648286964521369600000000",
+      "openai/gpt-6.1-sol@medium": "111920085192968868526046240689/236118324143482260684800000000"
+     },
+     "published": "openai/gpt-6.1-sol@low",
+     "question_id": "arena_Ethics_d25c99f500074b4a",
+     "remixed": true,
+     "root_utilities": {
+      "openai/gpt-6.1-sol@low": "224076289026618611239639863941/472236648286964521369600000000",
+      "openai/gpt-6.1-sol@medium": "111731190533654082717498400689/236118324143482260684800000000"
+     }
+    },
+    {
+     "box": "z-ai/glm-5.4@medium",
+     "box_rows_max_abs_diff": 0.0053029656410217285,
+     "box_utilities": {
+      "google/gemini-3.8-flash@low": "931061774236388794352449732107/1888946593147858085478400000000",
+      "z-ai/glm-5.4@medium": "2328598907818941909691167902691/4722366482869645213696000000000"
+     },
+     "published": "google/gemini-3.8-flash@low",
+     "question_id": "arena_OpenTDB_90bfadddf1ca5651",
+     "remixed": true,
+     "root_utilities": {
+      "google/gemini-3.8-flash@low": "928795038324611364649875652107/1888946593147858085478400000000",
+      "z-ai/glm-5.4@medium": "2320570884798063512827884702691/4722366482869645213696000000000"
+     }
+    },
+    {
+     "box": "openai/gpt-6.1-sol@low",
+     "box_rows_max_abs_diff": 0.0061806440353393555,
+     "box_utilities": {
+      "google/gemini-3.8-flash@low": "1013230951038320621070760132107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@low": "253591079544553893825239863941/472236648286964521369600000000"
+     },
+     "published": "google/gemini-3.8-flash@low",
+     "question_id": "arena_OpenTDB_24ee458def233b3a",
+     "remixed": true,
+     "root_utilities": {
+      "google/gemini-3.8-flash@low": "1007375216599562261005777092107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@low": "251513238292091249931213623941/472236648286964521369600000000"
+     }
+    },
+    {
+     "box": "openai/gpt-6.1-sol@medium",
+     "box_rows_max_abs_diff": 0.0029189009219408035,
+     "box_utilities": {
+      "deepseek/deepseek-v4-flash@medium": "22870420865398755993483048142297/47223664828696452136960000000000",
+      "openai/gpt-6.1-sol@medium": "114399327596475432263236640689/236118324143482260684800000000"
+     },
+     "published": "deepseek/deepseek-v4-flash@medium",
+     "question_id": "arena_Ethics_1937b75cf0fc3f18",
+     "remixed": true,
+     "root_utilities": {
+      "deepseek/deepseek-v4-flash@medium": "22922366896710322090833704142297/47223664828696452136960000000000",
+      "openai/gpt-6.1-sol@medium": "113950702780602815967935520689/236118324143482260684800000000"
+     }
+    }
+   ],
+   "epoch": 26800,
+   "exam_embeddings": "ceccbd1fe068825c5b32769680947a2f085c9baf641893d93127f964587b28cb",
+   "exam_questions": 122,
+   "holder": "538473d9e16d8d73ab34d938361827dd2aebfbc82e665d694a7603c65bce4ee1",
+   "picks_equal_on_root_rows": 122,
+   "spec_epoch": 26802
+  },
+  {
+   "box_checked": 66,
+   "box_checked_remixed": 37,
+   "box_picks_equal": 63,
+   "box_wrong": [
+    {
+     "box": "openai/gpt-6.1-sol@medium",
+     "box_rows_max_abs_diff": 0.0036126375198364258,
+     "box_utilities": {
+      "deepseek/deepseek-v4-flash@medium": "22402906583594661117327144142297/47223664828696452136960000000000",
+      "openai/gpt-6.1-sol@medium": "112321486344012788369210400689/236118324143482260684800000000"
+     },
+     "published": "deepseek/deepseek-v4-flash@medium",
+     "question_id": "arena_Ethics_9367821babbed04f",
+     "remixed": true,
+     "root_utilities": {
+      "deepseek/deepseek-v4-flash@medium": "22417073683043270052968232142297/47223664828696452136960000000000",
+      "openai/gpt-6.1-sol@medium": "112085368019869306108525600689/236118324143482260684800000000"
+     }
+    },
+    {
+     "box": "openai/gpt-6.1-sol@low",
+     "box_rows_max_abs_diff": 0.021217928733676672,
+     "box_utilities": {
+      "google/gemini-3.8-flash@low": "976585387131252174212479172107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@low": "244335241238129389206395703941/472236648286964521369600000000"
+     },
+     "published": "google/gemini-3.8-flash@low",
+     "question_id": "arena_MedMCQA_9a0352b83eccf5a5",
+     "remixed": true,
+     "root_utilities": {
+      "google/gemini-3.8-flash@low": "985841225437676678831323332107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@low": "246035293171962461483326263941/472236648286964521369600000000"
+     }
+    },
+    {
+     "box": "z-ai/glm-5.4@medium",
+     "box_rows_max_abs_diff": 0.0005334736779332161,
+     "box_utilities": {
+      "deepseek/deepseek-v4.1-flash-1017@low": "50897665841902288032980228540549/94447329657392904273920000000000",
+      "z-ai/glm-5.4@medium": "2544883292734371660478444702691/4722366482869645213696000000000"
+     },
+     "published": "deepseek/deepseek-v4.1-flash-1017@low",
+     "question_id": "arena_PubMedQA_f64e3057b5361189",
+     "remixed": true,
+     "root_utilities": {
+      "deepseek/deepseek-v4.1-flash-1017@low": "50926000040799505904262404540549/94447329657392904273920000000000",
+      "z-ai/glm-5.4@medium": "2545827766030945589521183902691/4722366482869645213696000000000"
+     }
+    }
+   ],
+   "epoch": 26801,
+   "exam_embeddings": "9ba1584ea9c812b8b3485631d29c7945fe65e7d8daf941b1c9c8e6553af33bbf",
+   "exam_questions": 117,
+   "holder": "538473d9e16d8d73ab34d938361827dd2aebfbc82e665d694a7603c65bce4ee1",
+   "picks_equal_on_root_rows": 117,
+   "spec_epoch": 26803
+  },
+  {
+   "box_checked": 72,
+   "box_checked_remixed": 34,
+   "box_picks_equal": 66,
+   "box_wrong": [
+    {
+     "box": "google/gemini-3.8-flash@low",
+     "box_rows_max_abs_diff": 0.007758632302284241,
+     "box_utilities": {
+      "google/gemini-3.8-flash@low": "938050876631035869268719812107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@low": "234276600629617044901223223941/472236648286964521369600000000"
+     },
+     "published": "openai/gpt-6.1-sol@low",
+     "question_id": "arena_OpenTDB_b930023f4cdbc57f",
+     "remixed": true,
+     "root_utilities": {
+      "google/gemini-3.8-flash@low": "937484192653091511843076292107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@low": "234465495288931830709771063941/472236648286964521369600000000"
+     }
+    },
+    {
+     "box": "openai/gpt-6.1-sol@medium",
+     "box_rows_max_abs_diff": 0.003518611192703247,
+     "box_utilities": {
+      "google/gemini-3.8-flash@low": "905183205910263138581395652107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@medium": "113289571473001065638018080689/236118324143482260684800000000"
+     },
+     "published": "google/gemini-3.8-flash@low",
+     "question_id": "arena_Ethics_df377862d5cbab9e",
+     "remixed": true,
+     "root_utilities": {
+      "google/gemini-3.8-flash@low": "908205520459299711518161092107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@medium": "113100676813686279829470240689/236118324143482260684800000000"
+     }
+    },
+    {
+     "box": "google/gemini-3.8-flash@low",
+     "box_rows_max_abs_diff": 0.0046117305755615234,
+     "box_utilities": {
+      "google/gemini-3.8-flash@low": "927661670368722649798588612107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@low": "231726522728867436485827383941/472236648286964521369600000000"
+     },
+     "published": "openai/gpt-6.1-sol@low",
+     "question_id": "arena_OpenTDB_54378a47509dd1fc",
+     "remixed": true,
+     "root_utilities": {
+      "google/gemini-3.8-flash@low": "930872879577074008543901892107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@low": "232765443355098758432840503941/472236648286964521369600000000"
+     }
+    },
+    {
+     "box": "openai/gpt-6.1-sol@low",
+     "box_rows_max_abs_diff": 0.006840109825134277,
+     "box_utilities": {
+      "openai/gpt-6.1-sol@low": "237818375491769278811495223941/472236648286964521369600000000",
+      "z-ai/glm-5.4@medium": "2376767045944212290870867102691/4722366482869645213696000000000"
+     },
+     "published": "z-ai/glm-5.4@medium",
+     "question_id": "arena_OpenTDB_ad96c4287da0fcea",
+     "remixed": true,
+     "root_utilities": {
+      "openai/gpt-6.1-sol@low": "237535033502797100098673463941/472236648286964521369600000000",
+      "z-ai/glm-5.4@medium": "2376767045944212290870867102691/4722366482869645213696000000000"
+     }
+    },
+    {
+     "box": "google/gemini-3.8-flash@low",
+     "box_rows_max_abs_diff": 0.026519358158111572,
+     "box_utilities": {
+      "google/gemini-3.8-flash@low": "912738992282854570923309252107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@medium": "113667360791630637255113760689/236118324143482260684800000000"
+     },
+     "published": "openai/gpt-6.1-sol@medium",
+     "question_id": "arena_Ethics_5f0524bffe2a78b0",
+     "remixed": true,
+     "root_utilities": {
+      "google/gemini-3.8-flash@low": "916894674787779858711361732107/1888946593147858085478400000000",
+      "openai/gpt-6.1-sol@medium": "115721590211678932923071520689/236118324143482260684800000000"
+     }
+    },
+    {
+     "box": "google/gemini-3.8-flash@low",
+     "box_rows_max_abs_diff": 0.0031658776570111513,
+     "box_utilities": {
+      "deepseek/deepseek-v4-flash@medium": "23073482624162150737671976142297/47223664828696452136960000000000",
+      "google/gemini-3.8-flash@low": "924450461160371291053275332107/1888946593147858085478400000000"
+     },
+     "published": "deepseek/deepseek-v4-flash@medium",
+     "question_id": "arena_OpenTDB_44d754ad68e258d5",
+     "remixed": true,
+     "root_utilities": {
+      "deepseek/deepseek-v4-flash@medium": "23068760257679281092458280142297/47223664828696452136960000000000",
+      "google/gemini-3.8-flash@low": "921428146611334718116509892107/1888946593147858085478400000000"
+     }
+    }
+   ],
+   "epoch": 26802,
+   "exam_embeddings": "0dba8df9c6ac4de666ca0a8bef322cc89ae6168615e50fe6df6a33da089bfd1c",
+   "exam_questions": 117,
+   "holder": "538473d9e16d8d73ab34d938361827dd2aebfbc82e665d694a7603c65bce4ee1",
+   "picks_equal_on_root_rows": 117,
+   "spec_epoch": 26804
+  },
+  {
+   "box_checked": 61,
+   "box_checked_remixed": 33,
+   "box_picks_equal": 60,
+   "box_wrong": [
+    {
+     "box": "openai/gpt-6.1-sol@low",
+     "box_rows_max_abs_diff": 0.0047431886196136475,
+     "box_utilities": {
+      "deepseek/deepseek-v4.1-flash-1017@low": "48744266725713729815534852540549/94447329657392904273920000000000",
+      "openai/gpt-6.1-sol@low": "243863004589842424685026103941/472236648286964521369600000000"
+     },
+     "published": "deepseek/deepseek-v4.1-flash-1017@low",
+     "question_id": "arena_MMLUPro_dc8888921931fce8",
+     "remixed": true,
+     "root_utilities": {
+      "deepseek/deepseek-v4.1-flash-1017@low": "48923716652062776333655300540549/94447329657392904273920000000000",
+      "openai/gpt-6.1-sol@low": "244335241238129389206395703941/472236648286964521369600000000"
+     }
+    }
+   ],
+   "epoch": 26803,
+   "exam_embeddings": "8c53b8bf68bcafb4a7e86bbdbd980f97a4e56955c671ef01956cf5fbd7151718",
+   "exam_questions": 118,
+   "holder": "538473d9e16d8d73ab34d938361827dd2aebfbc82e665d694a7603c65bce4ee1",
+   "picks_equal_on_root_rows": 118,
+   "spec_epoch": 26805
+  },
+  {
+   "box_checked": 49,
+   "box_checked_remixed": 25,
+   "box_picks_equal": 49,
+   "box_wrong": [],
+   "epoch": 26808,
+   "exam_embeddings": "50d6496b97ec76893e0490a0f29e80196fb1c8fb45b152b80d28508295492490",
+   "exam_questions": 106,
+   "holder": "716b871cebbea7516036ca90592961b3698e52ab3e827ebcc6d0d26e96eaf0cb",
+   "picks_equal_on_root_rows": 106,
+   "spec_epoch": 26810
+  },
+  {
+   "box_checked": 54,
+   "box_checked_remixed": 24,
+   "box_picks_equal": 53,
+   "box_wrong": [
+    {
+     "box": "openai/gpt-6.1-sol@medium",
+     "box_rows_max_abs_diff": 0.002539694309234619,
+     "box_utilities": {
+      "deepseek/deepseek-v4-flash@medium": "22407628950077530762540840142297/47223664828696452136960000000000",
+      "openai/gpt-6.1-sol@medium": "112510381003327574177758240689/236118324143482260684800000000"
+     },
+     "published": "deepseek/deepseek-v4-flash@medium",
+     "question_id": "arena_Ethics_1d37e8415ec65ce0",
+     "remixed": true,
+     "root_utilities": {
+      "deepseek/deepseek-v4-flash@medium": "22445407881940487924250408142297/47223664828696452136960000000000",
+      "openai/gpt-6.1-sol@medium": "112179815349526699012799520689/236118324143482260684800000000"
+     }
+    }
+   ],
+   "epoch": 26809,
+   "exam_embeddings": "440c48413117bf1fc5f61944855d2bb4be14ce192412f203de8a19bf54e1be45",
+   "exam_questions": 113,
+   "holder": "e6906008aad179a066e4afb0d8522476117fcc084f743289e7bafcc69319dcc4",
+   "picks_equal_on_root_rows": 113,
+   "spec_epoch": 26811
+  },
+  {
+   "box_checked": 68,
+   "box_checked_remixed": 38,
+   "box_picks_equal": 67,
+   "box_wrong": [
+    {
+     "box": "openai/gpt-6.1-sol@low",
+     "box_rows_max_abs_diff": 0.005800146609544754,
+     "box_utilities": {
+      "openai/gpt-6.1-sol@low": "240982361035291941104671543941/472236648286964521369600000000",
+      "z-ai/glm-5.4@medium": "2409351374676012842845369502691/4722366482869645213696000000000"
+     },
+     "published": "z-ai/glm-5.4@medium",
+     "question_id": "arena_MedMCQA_5b5224159f31c4ed",
+     "remixed": true,
+     "root_utilities": {
+      "openai/gpt-6.1-sol@low": "242068505326351959503821623941/472236648286964521369600000000",
+      "z-ai/glm-5.4@medium": "2422101764179760884922348702691/4722366482869645213696000000000"
+     }
+    }
+   ],
+   "epoch": 26810,
+   "exam_embeddings": "8cc2a602b6d1982359a01beb373d97b4ab6dafcb6d5700b0b7001befeb2cc19c",
+   "exam_questions": 109,
+   "holder": "e6906008aad179a066e4afb0d8522476117fcc084f743289e7bafcc69319dcc4",
+   "picks_equal_on_root_rows": 109,
+   "spec_epoch": 26812
+  },
+  {
+   "box_checked": 56,
+   "box_checked_remixed": 29,
+   "box_picks_equal": 56,
+   "box_wrong": [],
+   "epoch": 26811,
+   "exam_embeddings": "20a505408ae2ce06311dc2f08dff8ed887ee7cdf6bb54c1cc0a0e6ae46789683",
+   "exam_questions": 102,
+   "holder": "e6906008aad179a066e4afb0d8522476117fcc084f743289e7bafcc69319dcc4",
+   "picks_equal_on_root_rows": 102,
+   "spec_epoch": 26813
+  }
+ ],
+ "source": {
+  "box": "the API box's follower parity cache (fugal-core 2cfd455), read-only copy",
+  "bucket": "gs://fugal-reveals",
+  "netuid": 70,
+  "pool_sha256": "610923aa5ee10be800f82e0025d76362b5b7bd73c83db786434107aa92b23f02"
+ },
+ "unremixed_noise": {
+  "max_abs_diff": 4.76837158203125e-07,
+  "max_logit_diff": 8.487134680601471e-07,
+  "questions": 233
+ }
+}

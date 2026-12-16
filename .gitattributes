@@ -1,0 +1,4 @@
+# Pinned subnet consensus files: their sha256 is checked at load (fugal/subnet.py), so a
+# checkout must never rewrite their line endings.
+data/subnet/** -text
+data/success_conformance.json -text

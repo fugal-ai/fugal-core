@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv*/
+# packaging output from `pip install -e .` / a wheel build
+*.egg-info/
+build/
+dist/
+# third-party material fetched by scripts/fetch_backbone.py — never redistributed (see NOTICE)
+artifacts/
+# ...and as a SYMLINK, which `artifacts/` (trailing slash) does not match.
+/artifacts
+*.safetensors
+*.npy
+.env
+# your own graded evaluation fixture and its hidden-state cache (docs/EVALUATION.md)
+data/eval_fixture.jsonl
+*.hidden.npz
